@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>Rock, Paper, Scissors</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="header">
+      <p class="eyebrow">A CLASSIC SHOWDOWN</p>
+      <h1>Rock, Paper,<br><span>Scissors.</span></h1>
+      <p class="intro">Pick your move. See if you can beat the computer.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Score">
+      <div class="score">
+        <span class="score-label">YOU</span>
+        <span class="score-value" id="player-score" aria-live="polite">0</span>
+      </div>
+      <span class="score-divider" aria-hidden="true">:</span>
+      <div class="score">
+        <span class="score-label">COMPUTER</span>
+        <span class="score-value" id="computer-score" aria-live="polite">0</span>
+      </div>
+    </section>
+
+    <section class="arena" aria-label="Round result">
+      <div class="pick">
+        <span class="pick-label">YOUR PICK</span>
+        <span class="pick-icon" id="player-pick" aria-hidden="true">✊</span>
+      </div>
+      <div class="result" id="result" role="status" aria-live="polite">Make your move!</div>
+      <div class="pick">
+        <span class="pick-label">COMPUTER'S PICK</span>
+        <span class="pick-icon" id="computer-pick" aria-hidden="true">✊</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Choose your move">
+      <p class="controls-label">CHOOSE YOUR MOVE</p>
+      <div class="choices">
+        <button class="choice" type="button" data-choice="rock">
+          <span class="choice-icon" aria-hidden="true">✊</span>
+          <span>Rock</span>
+        </button>
+        <button class="choice" type="button" data-choice="paper">
+          <span class="choice-icon" aria-hidden="true">✋</span>
+          <span>Paper</span>
+        </button>
+        <button class="choice" type="button" data-choice="scissors">
+          <span class="choice-icon" aria-hidden="true">✌️</span>
+          <span>Scissors</span>
+        </button>
+      </div>
+      <button class="reset" id="reset" type="button">Reset score</button>
+    </section>
+
+    <footer>FIRST TO FUN. ALWAYS A REMATCH.</footer>
+  </main>
+</body>
+</html>
